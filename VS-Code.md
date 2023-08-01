@@ -1,0 +1,7 @@
+# Annoying things about VS Code
+
+- tabs: they are too large. and if too many are open it is very hard too search ones that are behind other UI elements.
+- multiple windows: you can't drag a tab to a different window. you can open a new window (CTRL + K, O) but its clunky.
+- not app bar with common things: for instance the 'go back' and debugging controls hide the tabs.
+- No text label to the common controls (file explorer)
+- bookmarks - this is an extension, and its annoying.
