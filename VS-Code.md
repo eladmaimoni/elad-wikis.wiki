@@ -6,3 +6,4 @@
 - No text label to the common controls (file explorer)
 - bookmarks - this is an extension, and its annoying.
 - pinning a tab is annoying, there is no "close all but pinned", the pin button is hard to find.
+- there is no feedback for a lot of operations that happen in the background.
