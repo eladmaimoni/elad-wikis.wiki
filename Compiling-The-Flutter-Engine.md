@@ -2,7 +2,7 @@
 
 * [Setting up the Engine development environment](https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment)
 * [Compiling the engine](https://github.com/flutter/flutter/wiki/Compiling-the-engine)
-
+* [Builidng the engine for embedded devices](https://www.industrialflutter.com/blogs/building-the-flutter-engine-for-embedded-hardware/)
 
 
 ```
