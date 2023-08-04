@@ -3,6 +3,20 @@
 * [Setting up the Engine development environment](https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment)
 * [Compiling the engine](https://github.com/flutter/flutter/wiki/Compiling-the-engine)
 
+
+
+```
+# clone flutter repo
+git clone https://github.com/flutter/flutter.git
+# checkout to your desired tag / commit
+git checkout 2.10.5
+# check which engine version (git commit) your flutter version needs
+cat ./bin/internal/engine.version
+# mine was 57d3bac3dd5cb5b0e464ab70e7bc8a0d8cf083ab
+
+
+```
+
 ### Important
 * Run all commands via powershell as adsministrator
 
