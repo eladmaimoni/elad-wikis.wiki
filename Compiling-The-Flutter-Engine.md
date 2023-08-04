@@ -8,12 +8,20 @@
 ```
 # clone flutter repo
 git clone https://github.com/flutter/flutter.git
-# checkout to your desired tag / commit
-git checkout 2.10.5
+# checkout to your desired tag / commit or desired channel
+git checkout 2.10.5 // specific commit
+flutter channel stable // stable channel
+flutter channel master // master channel
 # check which engine version (git commit) your flutter version needs
-cat ./bin/internal/engine.version
-# mine was 57d3bac3dd5cb5b0e464ab70e7bc8a0d8cf083ab
+cat ./bin/internal/engine.version # mine was 57d3bac3dd5cb5b0e464ab70e7bc8a0d8cf083ab
+# add the bin directory to the PATH
+setx PATH="$PATH:/new/path/to/append"
+# run flutter tool so it will download stuff
+flutter
 
+# switch to your desired channel / commit again and rerun flutter tool
+
+# add depot tools to path (C:\libs\depot_tools)
 
 ```
 
@@ -58,6 +66,10 @@ solutions = [
 3. With powershell **as admin**:
 * cd to the engine directory you just created
 * run `gclient sync`
+```
+gclient sync --revision=src/flutter@cdbeda788a293fa29665dc3fa3d6e63bd221cb0d
+(revision is the git hash specified in engine.version)
+```
 gclient sync in that directory. On Windows, gclient sync must be run as Administrator due to [this issue](https://github.com/flutter/flutter/issues/94580). This will fetch all the source code that Flutter depends on. Avoid interrupting this script, as doing so can leave your repository in an inconsistent state that is tedious to clean up. (This step automatically runs git clone, among other things.)
 
 4. Add a remote for the upstream repository:
