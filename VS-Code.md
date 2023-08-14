@@ -7,3 +7,4 @@
 - bookmarks - this is an extension, and its annoying.
 - pinning a tab is annoying, there is no "close all but pinned", the pin button is hard to find.
 - there is no feedback for a lot of operations that happen in the background.
+- if the bottom menu is closed, there is no way to easily find how to reopen it
