@@ -1,4 +1,8 @@
-adding a starting directory:
+Docs:
+
+https://learn.microsoft.com/en-us/windows/terminal/customize-settings/profile-general
+
+## adding a starting directory:
 
 ```
 {
@@ -9,3 +13,4 @@ adding a starting directory:
     "startingDirectory": "C:/"
 },
 ```
+
