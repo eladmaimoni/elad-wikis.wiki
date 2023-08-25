@@ -13,4 +13,4 @@ https://learn.microsoft.com/en-us/windows/terminal/customize-settings/profile-ge
     "startingDirectory": "C:/"
 },
 ```
-
+startupActions
