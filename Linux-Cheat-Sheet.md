@@ -5,3 +5,9 @@ Resources
 Commands
 
 * switching password: `passwd`
+
+### finding file system wide
+
+```
+sudo find / -name "*string-inside*"
+```
