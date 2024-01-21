@@ -11,3 +11,9 @@ Commands
 ```
 sudo find / -name "*string-inside*"
 ```
+
+# APT
+### listing all installed packages by size 
+```
+dpkg-query -Wf '${Installed-Size}\t${Package}\n' | sort -n
+```
