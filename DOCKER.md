@@ -5,6 +5,10 @@ docker container prune
 
 ### setting an alternative location for docker persistent data:
 
+THE METHOD THAT WORKS IS FOUND HERE:
+https://stackoverflow.com/questions/55344896/attempt-to-change-docker-data-root-fails-why
+
+
 edit the file /etc/docker/daemon.json
 exiting non is via CTRL+x , y and then hitting ENTER
 ```
