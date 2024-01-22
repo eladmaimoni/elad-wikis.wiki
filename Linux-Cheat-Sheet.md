@@ -6,14 +6,18 @@ Commands
 
 * switching password: `passwd`
 
+# FILES
 ### finding file system wide
-
 ```
 sudo find / -name "*string-inside*"
 ```
-
+### copying files to remote machince
+```
+sudo find / -name "*string-inside*"
+```
 # APT
 ### listing all installed packages by size 
 ```
 dpkg-query -Wf '${Installed-Size}\t${Package}\n' | sort -n
 ```
+
