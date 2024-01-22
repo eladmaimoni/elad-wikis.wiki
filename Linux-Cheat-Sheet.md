@@ -15,6 +15,10 @@ sudo find / -name "*string-inside*"
 ```
 sudo find / -name "*string-inside*"
 ```
+### display directories by size
+```
+sudo du -sh /var/lib/* | sort -h
+```
 # APT
 ### listing all installed packages by size 
 ```
