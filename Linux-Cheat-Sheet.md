@@ -17,6 +17,7 @@ sudo find / -name "*string-inside*"
 ```
 ### display directories by size
 ```
+sudo du -sh ./* | sort -h
 sudo du -sh /var/lib/* | sort -h
 ```
 # APT
