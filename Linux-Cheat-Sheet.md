@@ -2,8 +2,11 @@ Resources
 
 * [Setup WSL / Docker](https://learn.microsoft.com/en-us/windows/wsl/setup/environment)
 
-Commands
-
+# environment
+reload bashrc
+```
+source ~/.bashrc
+```
 * switching password: `passwd`
 
 # FILES
